@@ -37,6 +37,18 @@
   footer{background:linear-gradient(160deg,var(--cielo),var(--verde));color:#fff;margin-top:52px;padding:36px 0;text-align:center}
   footer a{color:#dff3ff}
   .contacto{font-size:1.05rem;line-height:1.9}
+  .flujo{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 4px}
+  .flujo .paso{background:var(--claro);color:#14557f;border-radius:8px;padding:8px 14px;font-size:.95rem}
+  .flujo .flecha{color:var(--verde);font-weight:bold}
+  img.ancha{width:100%;border-radius:10px;display:block;margin:16px 0}
+  .fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+  .fotos figure{margin:0}
+  .fotos img{width:100%;border-radius:10px;display:block}
+  .fotos figcaption{font-size:.88rem;color:var(--suave);margin-top:6px;text-align:center}
+  .clave{background:#eef7ee;border:1px solid #cfe6cf;border-radius:10px;padding:18px 22px;margin:18px 0}
+  .clave h3{color:var(--verde);font-weight:normal;font-size:1.12rem;margin-bottom:8px}
+  .clave ul{margin-left:20px}
+  .clave li{margin-bottom:4px}
 </style>
 </head>
 <body>
@@ -86,6 +98,71 @@
 </section>
 
 <section>
+  <h2>Nuestra planta de tratamiento</h2>
+  <p><em>Tecnología que transforma el agua y convierte los residuos en oportunidades.</em></p>
+  <p>Nuestra planta ha sido desarrollada con un enfoque integral que combina <strong>electrocoagulación avanzada, sedimentación optimizada, filtración multietapa y desinfección eficiente</strong>. El resultado es un agua limpia, clara y segura, que cumple con la <strong>NOM-003-SEMARNAT-1997</strong> y ofrece beneficios que van más allá del cumplimiento normativo.</p>
+  <div class="flujo">
+    <span class="paso">Agua cruda (entrada)</span><span class="flecha">→</span>
+    <span class="paso">Después del reactor EC</span><span class="flecha">→</span>
+    <span class="paso">Después de filtración</span><span class="flecha">→</span>
+    <span class="paso">Agua tratada (cumple Norma 003)</span>
+  </div>
+  <img class="ancha" src="proceso-agua.jpg" alt="Tres frascos con el avance del tratamiento: agua cruda oscura, agua después del reactor y agua tratada clara con el lodo separado">
+  <div class="servicios">
+    <div class="tarjeta">
+      <h3>Cumplimos la norma, pero vamos más allá</h3>
+      <p>No solo cumplimos con la NOM-003-SEMARNAT-1997: entregamos agua de alta calidad, con excelente transparencia, color controlado y baja carga orgánica. Esto permite su reúso seguro en múltiples aplicaciones y mejora la confianza de nuestros clientes.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Agua más clara, mejor calidad</h3>
+      <p>Gracias a nuestro proceso, el agua tratada presenta una claridad superior y estabilidad físico-química. La diferencia es visible y comprobable.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Menor consumo de energía</h3>
+      <p>Nuestra tecnología de electrocoagulación optimizada trabaja con menor consumo energético que los sistemas convencionales, gracias al control preciso de corriente, voltaje y tiempos de reacción.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Lodos: de problema a recurso</h3>
+      <p>Los lodos generados son más densos, compactos y fáciles de manejar. Esto reduce su volumen, facilita su transporte y disminuye los costos operativos y de disposición final.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Con potencial de aprovechamiento</h3>
+      <p>Los lodos pueden ser aprovechados como mejorador de suelos, en procesos de compostaje o en otras aplicaciones ambientales e industriales, transformando un residuo en un recurso valioso.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Operación inteligente y confiable</h3>
+      <p>El sistema cuenta con monitoreo en línea, registro de datos y control automatizado, lo que garantiza estabilidad, trazabilidad y facilidad de operación.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Listos para el futuro</h3>
+      <p>La planta está diseñada para integrarse con tecnologías complementarias como EVCO (evaporación y concentración), automatización avanzada e inteligencia artificial, abriendo el camino hacia plantas autosuficientes y de impacto ambiental positivo.</p>
+    </div>
+  </div>
+  <div class="fotos">
+    <figure>
+      <img src="lodo-mano.jpg" alt="Lodo ya tratado y seco, sostenido en la mano">
+      <figcaption>El lodo tratado: denso, compacto y manejable, listo para su aprovechamiento.</figcaption>
+    </figure>
+    <figure>
+      <img src="lodo-filtro.jpg" alt="Torta de lodo formada en la placa del filtro">
+      <figcaption>La torta de lodo al salir del filtrado.</figcaption>
+    </figure>
+  </div>
+  <div class="clave">
+    <h3>Beneficios clave</h3>
+    <ul>
+      <li>Cumplimiento normativo y calidad superior</li>
+      <li>Ahorro energético significativo</li>
+      <li>Reducción de volumen de lodos hasta 70–80 %</li>
+      <li>Menores costos de operación y mantenimiento</li>
+      <li>Lodos aprovechables y amigables con el ambiente</li>
+      <li>Tecnología escalable, inteligente y sostenible</li>
+    </ul>
+  </div>
+  <p>Más que una planta de tratamiento, ofrecemos una solución integral que protege el agua y el medio ambiente, y genera valor para las personas y la industria.</p>
+</section>
+
+<section>
   <h2>Resultados medidos, no promesas</h2>
   <p>En octubre de 2026, nuestra planta móvil de demostración trató 400 litros de agua residual en Polanco, Ciudad de México, con muestreo y análisis de laboratorio frente a la norma mexicana de reúso <strong>NOM-003</strong>:</p>
   <table>
@@ -98,7 +175,6 @@
   </table>
   <p>Los biosólidos resultantes se clasificaron como <strong>Clase B</strong> conforme a la NOM-004. Solicitud de patente en trámite ante el IMPI: <strong>MX/E/2025/055063</strong>.</p>
   <p class="nota">Estos resultados corresponden a nuestra planta de tratamiento. El agua tratada de la planta es agua de <strong>reúso</strong> — no es grado potable — y es ideal para <strong>agua de proceso y torres de enfriamiento</strong>. El módulo de baño Mil Baños es un desarrollo separado, y de él solo afirmamos lo que hemos medido.</p>
-  <img class="poster" src="planta.jpg" alt="Póster de la planta de tratamiento ATLCALTLI: el proceso y los lodos convertidos en recurso">
   <div class="video">
     <iframe src="https://www.youtube.com/embed/zkytdQf2Yl0" title="Planta de tratamiento ATLCALTLI en operación" allowfullscreen loading="lazy"></iframe>
   </div>
@@ -128,9 +204,8 @@
 <footer>
   <div class="wrap">
     <div class="contacto">
-      <strong>José Aurelio Guarneros Ruiz</strong><br>
-      ATLCALTLI · Mil Baños — Ciudad de México<br>
-      Correo: <a href="mailto:aurelioguarneros@gmail.com">aurelioguarneros@gmail.com</a><br>
+      <strong>ATLCALTLI</strong> · Mil Baños — Ciudad de México<br>
+      Correo: <a href="mailto:contacto@atlcaltli.one">contacto@atlcaltli.one</a><br>
       WhatsApp: <a href="https://wa.me/525534166188">+52 55 3416 6188</a>
     </div>
     <p style="margin-top:16px;font-style:italic;opacity:.9">Transformamos el agua. Transformamos el futuro.</p>
